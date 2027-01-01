@@ -1,287 +1,300 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600&display=swap");
 
 :root {
-    --color-primary: #34463B;
-    --color-secondary: #E8E2D9;
-    --color-text: #292929;
-    --color-background: #FAF9F6;
-    --color-white: #FFFFFF;
+  --color-primary: #34463b;
+  --color-secondary: #e8e2d9;
+  --color-text: #292929;
+  --color-background: #faf9f6;
+  --color-white: #ffffff;
 
-    --font-heading: "Playfair Display", serif;
-    --font-body: "Inter", sans-serif;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
 }
 
 * {
-    box-sizing: border-box;
-
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    font-family: var(--font-body);
-    font-size: 1.125em;
-    line-height: 1.6;
-    background-color: var(--color-background);
-    color: var(--color-text);
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.125em;
+  line-height: 1.6;
+  background-color: var(--color-background);
+  color: var(--color-text);
 }
 
 img {
-    display: block;
-    max-width: 100%;
-    height: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
-h1, h2, h3 {
-    font-family: var(--font-heading);
-    font-weight: 400;
-    line-height: 1.2;
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.2;
 }
 
 h1 {
-    font-size: 4rem;
+  font-size: 4rem;
 }
 
 h2 {
-    font-size: 2.5rem;
+  font-size: 2.5rem;
 }
 
 h3 {
-    font-size: 1.5rem;
-    font-weight: 600;
+  font-size: 1.5rem;
+  font-weight: 600;
 }
 header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1.5rem 5%;
-    background-color: var(--color-background);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 5%;
+  background-color: var(--color-background);
 }
 
 .logo {
-    font-family: var(--font-heading);
-    font-size: 3rem;
-    font-weight: 400;
-    letter-spacing: 0.2em;
-    color: var(--color-primary);
-    text-decoration: none;
+  display: block;
+  width: 18rem;
+}
+
+.logo img {
+  width: 100%;
+  height: auto;
 }
 
 header nav ul {
-    display: flex;
-    gap: 2rem;
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 header nav a {
-    color: var(--color-text);
-    text-decoration: none;
-    font-size: 1rem;
-    font-weight: 500;
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
 }
 
 header nav a:hover,
 header nav a[aria-current="page"] {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 .hero {
-    position: relative;
+  position: relative;
 }
 
 .hero img {
-    width: 100%;
-    height: 35rem;
-    object-fit: cover;
+  width: 100%;
+  height: 35rem;
+  object-fit: cover;
 }
 
 .hero-content {
-    position: absolute;
-    top: 50%;
-    left: 5%;
-    transform: translateY(-50%);
-    max-width: 35rem;
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  transform: translateY(-50%);
+  max-width: 35rem;
+  color: var(--color-white);
 }
 
 .hero-content h1 {
-    margin: 0 0 1rem;
+  margin: 0 0 1rem;
 }
 
 .hero-content p {
-    margin: 0 0 2rem;
+  margin: 0 0 2rem;
 }
 
 .hero-content a {
-    display: inline-block;
-    padding: 0.875rem 1.5rem;
-    background-color: var(--color-primary);
-    color: var(--color-white);
-    text-decoration: none;
-    font-size: 1rem;
-    font-weight: 600;
+  display: inline-block;
+  padding: 0.875rem 1.5rem;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
 }
 
 .hero-content a:hover {
-    background-color: var(--color-text);
+  background-color: var(--color-text);
 }
 
 .featured-products {
-    padding: 4rem 5%;
-    background-color: var(--color-secondary);
+  padding: 4rem 5%;
+  background-color: var(--color-secondary);
 }
 
 .featured-products h2 {
-    text-align: center;
-    margin: 0 0 2rem;
+  text-align: center;
+  margin: 0 0 2rem;
 }
 
 .product-grid {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
 }
 .product-card {
-    background-color: var(--color-white);
-    padding: 1rem;
-    text-align: center;
+  background-color: var(--color-white);
+  padding: 1rem;
+  text-align: center;
 }
 
 .product-card img {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
 }
 
 .product-card h3 {
-    margin: 1rem 0 0.5rem;
+  margin: 1rem 0 0.5rem;
 }
 
 .product-card p {
-    margin: 0 0 1rem;
+  margin: 0 0 1rem;
 }
 
 .product-card a {
-    display: inline-block;
-    padding: 0.75rem 1.25rem;
-    background-color: var(--color-primary);
-    color: var(--color-white);
-    text-decoration: none;
-    font-size: 1rem;
-    font-weight: 600;
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
 }
 
 .product-card a:hover {
-    background-color: var(--color-text);
+  background-color: var(--color-text);
 }
 
 footer {
-    background-color: var(--color-primary);
-    color: var(--color-white);
-    padding: 3rem 5%;
-    text-align: center;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 3rem 5%;
+  text-align: center;
 }
 
 footer h2 {
-    margin: 0 0 1rem;
-    letter-spacing: 0.2em;
+  margin: 0 0 1rem;
+  letter-spacing: 0.2em;
 }
 
 footer nav ul {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 1.5rem;
-    list-style: none;
-    padding: 0;
-    margin: 2rem 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
 }
 
 footer a {
-    color: var(--color-white);
-    text-decoration: none;
-    font-size: 1rem;
+  color: var(--color-white);
+  text-decoration: none;
+  font-size: 1rem;
 }
 
 footer a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
+a:focus-visible {
+  outline: 3px solid var(--color-text);
+  outline-offset: 4px;
+}
+
+.hero a:focus-visible,
+footer a:focus-visible {
+  outline-color: var(--color-white);
+}
 
 @media (max-width: 64rem) {
-    .logo {
-        font-size: 2rem;
-    }
+  .logo {
+    width: 13rem;
+  }
 
-    header nav ul {
-        gap: 1rem;
-    }
+  header nav ul {
+    gap: 1rem;
+  }
 
-    h1 {
-        font-size: 3rem;
-    }
+  h1 {
+    font-size: 3rem;
+  }
 
-    h2 {
-        font-size: 2rem;
-    }
+  h2 {
+    font-size: 2rem;
+  }
 
-    .hero img {
-        height: 28rem;
-    }
+  .hero img {
+    height: 28rem;
+  }
 
-    .hero-content {
-        max-width: 28rem;
-    }
+  .hero-content {
+    max-width: 28rem;
+  }
 
-    .product-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 @media (max-width: 37.5rem) {
-    header {
-        flex-direction: column;
-        gap: 1rem;
-    }
+  header {
+    flex-direction: column;
+    gap: 1rem;
+  }
 
-    header nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+  header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 
-    h1 {
-        font-size: 2rem;
-    }
+  h1 {
+    font-size: 2rem;
+  }
 
-    h2 {
-        font-size: 1.75rem;
-    }
+  h2 {
+    font-size: 1.75rem;
+  }
 
-    .product-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-    }
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
 
-    .featured-products {
-        padding: 2rem 5%;
-    }
+  .featured-products {
+    padding: 2rem 5%;
+  }
 
-    .product-card {
-        padding: 0.75rem;
-    }
+  .product-card {
+    padding: 0.75rem;
+  }
 
-    .product-card a {
-        padding: 0.75rem;
-    }
-    .hero img {
+  .product-card a {
+    padding: 0.75rem;
+  }
+  .hero img {
     height: 18rem;
-}
+  }
 
-.hero-content {
+  .hero-content {
     position: static;
     transform: none;
     max-width: 100%;
     padding: 2rem 1.5rem;
     text-align: center;
     background-color: var(--color-secondary);
-}
+    color: var(--color-text);
+  }
 }

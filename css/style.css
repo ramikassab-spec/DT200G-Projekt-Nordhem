@@ -275,6 +275,23 @@ footer a:focus-visible {
   font-weight: 500;
 }
 
+.product-video {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 2rem 5% 4rem;
+  text-align: center;
+}
+
+.product-video h2 {
+  margin: 0 0 2rem;
+}
+
+.product-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 @media (max-width: 64rem) {
   .logo {
     width: 13rem;

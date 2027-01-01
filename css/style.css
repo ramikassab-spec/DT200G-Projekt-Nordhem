@@ -223,6 +223,58 @@ footer a:focus-visible {
   outline-color: var(--color-white);
 }
 
+.product-detail {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4rem;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 4rem 5%;
+}
+
+.product-gallery img {
+  width: 100%;
+}
+
+.product-info h1 {
+  margin: 0 0 0.5rem;
+}
+
+.product-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.product-thumbnails img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.product-price {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.product-info h2 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+}
+
+.product-info ul {
+  padding-left: 1.25rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 2rem;
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
 @media (max-width: 64rem) {
   .logo {
     width: 13rem;
@@ -250,6 +302,10 @@ footer a:focus-visible {
 
   .product-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+  .product-detail {
+    gap: 2rem;
+    padding: 3rem 5%;
   }
 }
 
@@ -300,5 +356,17 @@ footer a:focus-visible {
     text-align: center;
     background-color: var(--color-secondary);
     color: var(--color-text);
+  }
+  .product-detail {
+    grid-template-columns: 1fr;
+    padding: 2rem 5%;
+  }
+
+  .product-thumbnails {
+    gap: 0.5rem;
+  }
+
+  .product-price {
+    font-size: 1.5rem;
   }
 }

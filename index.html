@@ -10,20 +10,26 @@
 <body>
     <header>
         <a href="index.html" class="logo">NORDHEM</a>
-        <nav>
+        <nav aria-label="Huvudmeny">
             <ul>
                 <li><a href="index.html" aria-current="page">Hem</a></li>
-                <li><a href="#">Produkter</a></li>
-                <li><a href="#">Om oss</a></li>
-                <li><a href="#">Kontakt</a></li>
+                <li><a href="produkter.html">Produkter</a></li>
+                <li><a href="om-oss.html">Om oss</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
             </ul>
         </nav>
     </header>
     <main>
         <section class="hero">
+            <picture>
+                <source srcset="images/nordhem-hero.webp" type="image/webp">
+                <img src="images/nordhem-hero.jpg" alt="Skandinavisk heminredning med dekorativa vaser">
+            </picture>
+            <div class="hero-content">
             <h1>Skapa ett hem att trivas i.</h1>
             <p>Upptäck tidlös skandinavisk heminredning där enkelhet, kvalitet och harmoni möts.</p>
             <a href="produkter.html">Se alla produkter</a>
+            </div>
         </section>
 
         <section class="featured-products">
@@ -31,19 +37,79 @@
             <div class="product-grid">
                 <article class="product-card">
                     <picture>
-                        <source srcset="images/sken.webp" type="images/webp">
-                        <img src="images/" alt="SKEN bordslampa">
+                        <source srcset="images/sken.webp" type="image/webp">
+                        <img src="images/sken.jpg" alt="SKEN bordslampa">
                     </picture>
                     <h3>SKEN</h3>
                     <p>499 kr</p>
                     <a href="sken.html">Visa produkt</a>
                 </article>
 
+                <article class="product-card">
+                    <picture>
+                        <source srcset="images/ang.webp" type="image/webp">
+                        <img src="images/ang.jpg" alt="ÄNG vas">
+                    </picture>
+                    <h3>ÄNG</h3>
+                    <p>249 kr</p>
+                    <a href="ang.html">Visa produkt</a>
+                </article>
+
+                <article class="product-card">
+                    <picture>
+                        <source srcset="images/glod.webp" type="image/webp">
+                        <img src="images/glod.jpg" alt="GLÖD ljusstakar">
+                    </picture>
+                    <h3>GLÖD</h3>
+                    <p>149 kr</p>
+                    <a href="glod.html">Visa produkt</a>
+                </article>
+
+                <article class="product-card">
+                    <picture>
+                        <source srcset="images/dal.webp" type="image/webp">
+                        <img src="images/dal.jpg" alt="DAL skål">
+                    </picture>
+                    <h3>DAL</h3>
+                    <p>179 kr</p>
+                    <a href="dal.html">Visa produkt</a>
+                </article>
+
+                <article class="product-card">
+                    <picture>
+                        <source srcset="images/blom.webp" type="image/webp">
+                        <img src="images/blom.jpg" alt="BLOM set med tre vaser">
+                    </picture>
+                    <h3>BLOM</h3>
+                    <p>199 kr</p>
+                    <a href="blom.html">Visa produkt</a>
+                </article>
+                
+
             </div>
 
         </section>
 
     </main>
+
+    <footer>
+        <h2>NORDHEM</h2>
+        <p>
+            Skandinavisk heminredning för alla hem
+        </p>
+        <nav aria-label="Sidofotsmeny">
+            <ul>
+                <li><a href="index.html" aria-current="page">Hem</a></li>
+                <li><a href="produkter.html">Produkter</a></li>
+                <li><a href="om-oss.html">Om oss</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+        <p>
+            Copyright: © 2027 NORDHEM.
+        </p>
+        
+    </footer>
 
 </body>
 </html>

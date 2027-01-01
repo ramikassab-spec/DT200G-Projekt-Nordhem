@@ -133,7 +133,8 @@ header nav a[aria-current="page"] {
   background-color: var(--color-secondary);
 }
 
-.featured-products h2 {
+.featured-products > h1,
+.featured-products > h2 {
   text-align: center;
   margin: 0 0 2rem;
 }
@@ -155,7 +156,10 @@ header nav a[aria-current="page"] {
   object-fit: cover;
 }
 
+.product-card h2,
 .product-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
   margin: 1rem 0 0.5rem;
 }
 

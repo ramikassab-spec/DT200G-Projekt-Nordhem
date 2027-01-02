@@ -306,6 +306,24 @@ footer a:focus-visible {
   background-color: var(--color-secondary);
 }
 
+.contact-section {
+  padding: 4rem 5%;
+}
+
+.contact-info {
+  background-color: var(--color-secondary);
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.contact-info h2 {
+  margin-top: 0;
+}
+
+.contact-info p {
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 64rem) {
   .logo {
     width: 13rem;
@@ -403,5 +421,12 @@ footer a:focus-visible {
   .about-company,
   .about-developer {
     padding: 2rem 5%;
+  }
+  .contact-section {
+    padding: 2rem 5%;
+  }
+
+  .contact-info {
+    padding: 1.5rem;
   }
 }
